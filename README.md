@@ -35,5 +35,5 @@ I design and build production-grade data engineering pipelines, spatial optimiza
 
 ### 📫 Connect & Collaborate
 - **Email:** [mashahin2009@gmail.com](mailto:mashahin2009@gmail.com)
-- **LinkedIn:** [linkedin.com/in/https://www.linkedin.com/in/muhammad-shahin-66879630](https://www.linkedin.com)
-- **Medium:** [medium.com/@https://medium.com/@mashahin2009](https://medium.com)
+- **LinkedIn:** [linkedin.com/in/muhammad-shahin-66879630](https://www.linkedin.com/in/muhammad-shahin-66879630)
+- **Medium:** [medium.com/@mashahin2009](https://medium.com/@mashahin2009)
