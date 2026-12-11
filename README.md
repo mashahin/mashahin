@@ -1,0 +1,39 @@
+### Hi, I'm Muhammad A. Shahin 👋
+**Data Scientist, Geospatial Engineer & AI/ML Instructor** based in Winnipeg, Canada.
+
+I design and build production-grade data engineering pipelines, spatial optimization models, and applied machine learning / Generative AI solutions—bridging **Precision Agriculture**, **Supply Chain Logistics**, and **Enterprise Analytics**.
+
+---
+
+### 🚀 Core Focus Areas
+- **Geospatial & Supply Chain Optimization:** Spatial warehousing, network routing, and spring-thaw freight modeling (`PostGIS`, `QGIS`, `OSMnx`, `NetworkX`, `OR-Tools`, `Power BI`)
+- **Data Engineering & Streaming:** Distributed ETL workflows, event-driven telemetry, and relational/NoSQL data platforms (`Python`, `PySpark`, `Apache Kafka`, `PostgreSQL`, `SQLAlchemy`, `Airflow`)
+- **Machine Learning & Generative AI:** Predictive modeling, computer vision/hyperspectral analytics, RAG pipelines, and autonomous AI agents (`PyTorch`, `TensorFlow`, `Scikit-learn`, `LangChain`, `FastAPI`)
+- **DevOps & Cloud Deployment:** Reproducible testing, containerization, and CI/CD automation (`Docker`, `Kubernetes`, `Jenkins`, `pytest`, `Git`)
+
+---
+
+### 📝 Featured Technical Writing (Applied GIS Series on Medium)
+- **Part 1:** Applied GIS & Spatial Data Engineering Overview
+- **Part 2:** Automated Crop Health & Yield Risk Monitor → [Code](https://github.com/mashahin/precision-ag-monitor)
+- **Part 3:** Optimizing Warehouse Placement & Spring Thaw Freight Detours in Manitoba → [Code](https://github.com/mashahin/freight-routing-optimizer)
+- **Part 4:** “15-Minute City” & Retail Site Selector *(Upcoming)*
+
+---
+
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2F%20PostGIS-336791?style=flat&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow%20%2F%20PyTorch-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+
+---
+
+### 📫 Connect & Collaborate
+- **Email:** [mashahin2009@gmail.com](mailto:mashahin2009@gmail.com)
+- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com) *(replace with your LinkedIn URL)*
+- **Medium:** [medium.com/@your-handle](https://medium.com) *(replace with your Medium profile & article links)*
