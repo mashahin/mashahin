@@ -13,6 +13,13 @@ I design and build production-grade data engineering pipelines, **Enterprise Ene
 
 ---
 
+### 📝 Featured Projects
+1. Enterprise Energy Data Platform
+2. Freight Hub Optimizer
+3. Precision Agriculture Monitor
+   
+---
+
 ### 📝 Featured Technical Writing (Applied GIS Series on Medium)
 - **Part 1:** Applied GIS & Spatial Data Engineering Overview
 - **Part 2:** Automated Crop Health & Yield Risk Monitor → [Code](https://github.com/mashahin/precision-ag-monitor)
