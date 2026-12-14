@@ -1,5 +1,5 @@
 ### Hi, I'm Muhammad A. Shahin 👋
-**Data Scientist, Geospatial Engineer & AI/ML Instructor** based in Winnipeg, Canada.
+**Data Engineer | Data Platform Developer | Applied AI/ML & Geospatial Systems** based in Winnipeg, Canada.
 
 I design and build production-grade data engineering pipelines, spatial optimization models, and applied machine learning / Generative AI solutions—bridging **Precision Agriculture**, **Supply Chain Logistics**, and **Enterprise Analytics**.
 
