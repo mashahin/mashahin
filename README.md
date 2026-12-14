@@ -6,8 +6,8 @@ I design and build production-grade data engineering pipelines, spatial optimiza
 ---
 
 ### 🚀 Core Focus Areas
-- **Geospatial & Supply Chain Optimization:** Spatial warehousing, network routing, and spring-thaw freight modeling (`PostGIS`, `QGIS`, `OSMnx`, `NetworkX`, `OR-Tools`, `Power BI`)
 - **Data Engineering & Streaming:** Distributed ETL workflows, event-driven telemetry, and relational/NoSQL data platforms (`Python`, `PySpark`, `Apache Kafka`, `PostgreSQL`, `SQLAlchemy`, `Airflow`)
+- **Geospatial & Supply Chain Optimization:** Spatial warehousing, network routing, and spring-thaw freight modeling (`PostGIS`, `QGIS`, `OSMnx`, `NetworkX`, `OR-Tools`, `Power BI`)
 - **Machine Learning & Generative AI:** Predictive modeling, computer vision/hyperspectral analytics, RAG pipelines, and autonomous AI agents (`PyTorch`, `TensorFlow`, `Scikit-learn`, `LangChain`, `FastAPI`)
 - **DevOps & Cloud Deployment:** Reproducible testing, containerization, and CI/CD automation (`Docker`, `Kubernetes`, `Jenkins`, `pytest`, `Git`)
 
