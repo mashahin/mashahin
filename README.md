@@ -15,8 +15,8 @@ I design and build production-grade data engineering pipelines, **Enterprise Ene
 
 ### 📝 Featured Projects
 1. Enterprise Energy Data Platform
-2. Freight Hub Optimizer
-3. Precision Agriculture Monitor
+2. Precision Agriculture Monitor
+3. Freight Hub Optimizer
 4. Commercial Site Selector
    
 ---
