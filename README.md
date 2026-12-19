@@ -17,7 +17,7 @@ I design and build production-grade data engineering pipelines, **Enterprise Ene
 1. Enterprise Energy Data Platform
 2. Freight Hub Optimizer
 3. Precision Agriculture Monitor
-4. Commercial Site Selection
+4. Commercial Site Selector
    
 ---
 
@@ -25,7 +25,7 @@ I design and build production-grade data engineering pipelines, **Enterprise Ene
 - **Part 1:** Applied GIS & Spatial Data Engineering Overview
 - **Part 2:** Automated Crop Health & Yield Risk Monitor → [Code](https://github.com/mashahin/precision-ag-monitor)
 - **Part 3:** Optimizing Warehouse Placement & Spring Thaw Freight Detours in Manitoba → [Code](https://github.com/mashahin/freight-routing-optimizer)
-- **Part 4:** “15-Minute City” & Retail Site Selector -> [Code](https://github.com/mashahin/winnipeg-site-selection)
+- **Part 4:** Commercial Site Selection Engine -> [Code](https://github.com/mashahin/winnipeg-site-selection)
 
 ---
 
